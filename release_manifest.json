@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "dataset_version": "v1.0.0",
+  "repository": "hjhj-2008/BONE_plus",
+  "release_tag": "v1.0.0",
+  "total_point_clouds": 1560,
+  "unique_cases": 754,
+  "files": {
+    "spine.h5": {
+      "point_clouds": 487,
+      "bytes": 7575630480,
+      "sha256": "b79c503905f63e3ffe94ecd93ad01304e2763559b06c97a1d91dab5f5ad0ba7b",
+      "parts": [
+        {
+          "asset": "spine.h5.part001",
+          "bytes": 1900000000,
+          "sha256": "e050925195f9ffb4bf518a23d441d25766876a89b2d86e3bff0e75348186537e"
+        },
+        {
+          "asset": "spine.h5.part002",
+          "bytes": 1900000000,
+          "sha256": "711d4c5869124c1c08460de5b3ac9fabf4b6865846b80fc065ec942a94a2fc8f"
+        },
+        {
+          "asset": "spine.h5.part003",
+          "bytes": 1900000000,
+          "sha256": "c8cdf9180cbeec621597c99458234a2d46bc4b1df7921ddaa2b2d4144b8e0f51"
+        },
+        {
+          "asset": "spine.h5.part004",
+          "bytes": 1875630480,
+          "sha256": "fc10f95c0af8085933d26573caf165380034ea272f9b43b0bd0ba97dc5f3085a"
+        }
+      ]
+    },
+    "hip.h5": {
+      "point_clouds": 104,
+      "bytes": 357898952,
+      "sha256": "a0a3fb4c7d3938d884a5446e91b5f0ca9f046e162cb09975a5162ce2737cc4d9",
+      "parts": [
+        {
+          "asset": "hip.h5",
+          "bytes": 357898952,
+          "sha256": "a0a3fb4c7d3938d884a5446e91b5f0ca9f046e162cb09975a5162ce2737cc4d9"
+        }
+      ]
+    },
+    "humerus.h5": {
+      "point_clouds": 97,
+      "bytes": 58345232,
+      "sha256": "153aab95d9d59f1fe69f52ecb019d5a42ec94dedbc8e79cdb572d7525e12572a",
+      "parts": [
+        {
+          "asset": "humerus.h5",
+          "bytes": 58345232,
+          "sha256": "153aab95d9d59f1fe69f52ecb019d5a42ec94dedbc8e79cdb572d7525e12572a"
+        }
+      ]
+    },
+    "femur.h5": {
+      "point_clouds": 148,
+      "bytes": 197108368,
+      "sha256": "1d43537fc608a299e269628f67f7c5f60bf5a3a4c9de84ea75dd9f8463ec6c8f",
+      "parts": [
+        {
+          "asset": "femur.h5",
+          "bytes": 197108368,
+          "sha256": "1d43537fc608a299e269628f67f7c5f60bf5a3a4c9de84ea75dd9f8463ec6c8f"
+        }
+      ]
+    },
+    "pelvis.h5": {
+      "point_clouds": 267,
+      "bytes": 7591621264,
+      "sha256": "f0dda703b004651fe9660b3cdddf44eca252f1672824e1d3350108f483278bf1",
+      "parts": [
+        {
+          "asset": "pelvis.h5.part001",
+          "bytes": 1900000000,
+          "sha256": "a7d7c1491aebd80ba927d1b9c9cec26fde2329e54e6845bf594cec52da9a1ba1"
+        },
+        {
+          "asset": "pelvis.h5.part002",
+          "bytes": 1900000000,
+          "sha256": "7a9d75c39af08d45841191a0c9b7385715c6b2e7b21b97e7478fc9aa36ac21e3"
+        },
+        {
+          "asset": "pelvis.h5.part003",
+          "bytes": 1900000000,
+          "sha256": "889b7d83efc70b7efd63d0ddf1f5abc8f3ab47d574cead64b3f9d2a346d7ac32"
+        },
+        {
+          "asset": "pelvis.h5.part004",
+          "bytes": 1891621264,
+          "sha256": "e6cfee9a019786261e35a231285ea0594c5ebca2852dc20cd895420429fd4e37"
+        }
+      ]
+    },
+    "scapula.h5": {
+      "point_clouds": 129,
+      "bytes": 176765904,
+      "sha256": "e7342bf0a27dc0ef83e5e2f8b90f747d28ff4f925e90dd3bcf9ae864ac78b8d7",
+      "parts": [
+        {
+          "asset": "scapula.h5",
+          "bytes": 176765904,
+          "sha256": "e7342bf0a27dc0ef83e5e2f8b90f747d28ff4f925e90dd3bcf9ae864ac78b8d7"
+        }
+      ]
+    },
+    "clavicula.h5": {
+      "point_clouds": 121,
+      "bytes": 43681976,
+      "sha256": "d7be8321dc7cb33251d01073d859ceed27af377f4e9955069a10dabb63608513",
+      "parts": [
+        {
+          "asset": "clavicula.h5",
+          "bytes": 43681976,
+          "sha256": "d7be8321dc7cb33251d01073d859ceed27af377f4e9955069a10dabb63608513"
+        }
+      ]
+    },
+    "rib.h5": {
+      "point_clouds": 207,
+      "bytes": 1259704368,
+      "sha256": "90616eee163ccdf31a30e1c3513cf7dd87527d45ca944eb96f4d27efcad38ffb",
+      "parts": [
+        {
+          "asset": "rib.h5",
+          "bytes": 1259704368,
+          "sha256": "90616eee163ccdf31a30e1c3513cf7dd87527d45ca944eb96f4d27efcad38ffb"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3045 @@
+{
+  "schema_version": 1,
+  "dataset_version": "v1.0.0",
+  "split_id": "ct_level_stratified_8_1_1_seed20260915",
+  "method": "patient/CT-level source-constrained multilabel stratification",
+  "seed": 20260915,
+  "group_key": [
+    "source_dataset",
+    "case_id"
+  ],
+  "case_counts": {
+    "train": 603,
+    "validation": 75,
+    "test": 76
+  },
+  "point_cloud_counts": {
+    "train": 1248,
+    "validation": 156,
+    "test": 156
+  },
+  "splits": {
+    "train": [
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0001"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0002"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0003"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0004"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0006"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0007"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0008"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0009"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0010"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0011"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0012"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0014"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0016"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0017"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0018"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0019"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0020"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0022"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0023"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0026"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0028"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0029"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0030"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0033"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0034"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0035"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0036"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0037"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0038"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0039"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0041"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0042"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0043"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0044"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0045"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0046"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0047"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0051"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0052"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0053"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0054"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0055"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0056"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0057"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0058"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0059"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0061"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0062"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0063"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0064"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0065"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0066"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0067"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0072"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0073"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0074"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0075"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0076"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0077"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0078"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0080"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0081"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0082"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0083"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0084"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0085"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0086"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0087"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0088"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0089"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0090"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0091"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0092"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0093"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0094"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0095"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0096"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0097"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0099"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0100"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0101"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0102"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0106"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0107"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0108"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0109"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0110"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0111"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0112"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0113"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0114"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0115"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0116"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0118"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0119"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0120"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0121"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0122"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0124"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0125"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0126"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0127"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0128"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0129"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0130"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0132"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0135"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0136"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0137"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0138"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0139"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0140"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0141"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0143"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0146"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0147"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0148"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0149"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0150"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0151"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0154"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0155"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0156"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0157"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0158"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0159"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0160"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0161"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0163"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0164"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0165"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0166"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0167"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0168"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0171"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0172"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0173"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0174"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0175"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0176"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0177"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0178"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0179"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0180"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0181"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0183"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0184"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0185"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0001"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0002"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0005"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0007"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0008"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0009"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0011"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0012"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0013"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0014"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0015"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0016"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0017"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0018"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0020"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0021"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0023"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0024"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0025"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0026"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0027"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0028"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0029"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0030"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0031"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0032"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0033"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0034"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0035"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0037"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0038"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0039"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0040"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0041"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0042"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0044"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0045"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0046"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0049"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0050"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0052"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0053"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0054"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0056"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0057"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0058"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0059"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0061"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0062"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0063"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0064"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0065"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0066"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0068"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0070"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0071"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0072"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0074"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0075"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0076"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0078"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0079"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0080"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0081"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0082"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0083"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0084"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0085"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0086"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0087"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0088"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0091"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0092"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0094"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0095"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0096"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0097"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0100"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0101"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0102"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0104"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0105"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0106"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0107"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0108"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0109"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0110"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0111"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0112"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0113"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0114"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0115"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0116"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0117"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0118"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0120"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0121"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0123"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0124"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0125"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0126"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0127"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0128"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0129"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0130"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0133"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0135"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0137"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0138"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0139"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0141"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0142"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0143"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0144"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0145"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0146"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0147"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0148"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0149"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0150"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0151"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0152"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0153"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0154"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0155"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0156"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0157"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0158"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0160"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0161"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0163"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0164"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0165"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0167"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0168"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0169"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0171"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0172"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0173"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0174"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0175"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0176"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0177"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0178"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0179"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0181"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0182"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0183"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0184"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0186"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0187"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0188"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0189"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0190"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0191"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0192"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0193"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0195"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0196"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0197"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0001"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0002"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0003"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0005"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0007"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0008"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0010"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0011"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0012"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0013"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0014"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0015"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0016"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0017"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0020"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0021"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0022"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0023"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0024"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0026"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0027"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0028"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0029"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0030"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0031"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0032"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0033"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0034"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0035"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0036"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0037"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0040"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0042"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0045"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0046"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0047"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0048"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0049"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0050"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0051"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0052"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0053"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0054"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0055"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0058"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0059"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0060"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0062"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0063"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0064"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0065"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0066"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0067"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0068"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0070"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0071"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0072"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0073"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0074"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0075"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0078"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0079"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0080"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0081"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0082"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0083"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0084"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0086"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0087"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0088"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0090"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0091"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0092"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0093"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0094"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0095"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0096"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0097"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0098"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0099"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0100"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0101"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0102"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0103"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0104"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0105"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0106"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0107"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0108"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0110"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0111"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0112"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0113"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0114"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0116"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0117"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0120"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0122"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0123"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0124"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0125"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0126"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0127"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0128"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0129"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0131"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0132"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0134"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0135"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0136"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0137"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0139"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0140"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0141"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0142"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0144"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0145"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0149"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0150"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0151"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0152"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0153"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0154"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0155"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0156"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0157"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0158"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0159"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0160"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0161"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0163"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0165"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0167"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0168"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0169"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0170"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0171"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0172"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0173"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0174"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0001"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0003"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0004"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0005"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0006"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0007"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0009"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0010"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0011"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0012"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0013"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0014"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0015"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0016"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0017"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0018"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0019"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0020"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0023"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0024"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0027"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0028"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0030"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0031"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0032"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0033"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0034"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0035"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0036"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0037"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0039"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0040"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0041"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0042"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0044"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0045"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0046"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0047"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0049"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0051"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0052"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0055"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0056"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0057"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0058"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0059"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0060"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0061"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0062"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0063"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0065"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0066"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0069"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0071"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0072"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0073"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0074"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0075"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0076"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0077"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0079"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0080"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0081"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0083"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0085"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0087"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0088"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0089"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0090"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0091"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0092"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0094"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0095"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0097"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0098"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0099"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0100"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0101"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0102"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0103"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0104"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0105"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0106"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0107"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0109"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0110"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0111"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0112"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0113"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0114"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0115"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0116"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0118"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0119"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0120"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0121"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0122"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0123"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0125"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0126"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0127"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0129"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0130"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0131"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0132"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0133"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0134"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0136"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0137"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0139"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0140"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0141"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0143"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0144"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0145"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0146"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0147"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0148"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0149"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0150"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0153"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0154"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0155"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0156"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0157"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0158"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0159"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0161"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0162"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0163"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0164"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0165"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0166"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0167"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0168"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0169"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0170"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0171"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0173"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0175"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0176"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0177"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0178"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0181"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0182"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0183"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0184"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0186"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0187"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0188"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0189"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0190"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0192"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0193"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0194"
+      }
+    ],
+    "validation": [
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0013"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0015"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0021"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0024"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0040"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0049"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0050"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0060"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0068"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0079"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0098"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0105"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0131"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0134"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0142"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0144"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0145"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0182"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0010"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0036"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0043"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0048"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0067"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0069"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0073"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0077"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0099"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0103"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0119"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0122"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0131"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0134"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0136"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0159"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0180"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0185"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0198"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0199"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0019"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0038"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0044"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0056"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0057"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0069"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0076"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0077"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0089"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0109"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0118"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0119"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0130"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0138"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0147"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0162"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0175"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0008"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0025"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0026"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0029"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0038"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0043"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0048"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0050"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0054"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0064"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0067"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0082"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0084"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0096"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0124"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0135"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0152"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0160"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0179"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0180"
+      }
+    ],
+    "test": [
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0005"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0025"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0027"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0031"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0032"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0048"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0069"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0070"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0071"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0103"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0104"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0117"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0123"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0133"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0152"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0153"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0162"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0169"
+      },
+      {
+        "source_dataset": "CTPelvic1K",
+        "case_id": "CTPelvic1K_0170"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0003"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0004"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0006"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0019"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0022"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0047"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0051"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0055"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0060"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0089"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0090"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0093"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0098"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0132"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0140"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0162"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0166"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0170"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0194"
+      },
+      {
+        "source_dataset": "CTSpine1K",
+        "case_id": "CTSpine1K_0200"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0004"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0006"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0009"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0018"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0025"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0039"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0041"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0043"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0061"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0085"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0115"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0121"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0133"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0143"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0146"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0148"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0164"
+      },
+      {
+        "source_dataset": "Institutional",
+        "case_id": "case_0166"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0002"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0021"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0022"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0053"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0068"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0070"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0078"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0086"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0093"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0108"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0117"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0128"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0138"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0142"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0151"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0172"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0174"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0185"
+      },
+      {
+        "source_dataset": "TotalSegmentator",
+        "case_id": "TotalSegmentator_0191"
+      }
+    ]
+  }
+}
