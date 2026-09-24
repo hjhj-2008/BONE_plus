@@ -144,7 +144,7 @@ print(points.shape, case_id, source_dataset, bone_class)
 | Test | 76 | 156 | 20 | 19 | 19 | 18 |
 | **Total** | **754** | **1,560** | **200** | **185** | **194** | **175** |
 
-The split uses an approximately 8:1:1 ratio and source-constrained multilabel stratification with the fixed seed `20260915`. Public and institutional cases are intentionally represented in all three subsets. This evaluates generalization to unseen patients within the represented multi-source data domain; it should not be described as independent external validation.
+The split uses an approximately 8:1:1 ratio and source-constrained multilabel stratification with the fixed seed. Public and institutional cases are intentionally represented in all three subsets. This evaluates generalization to unseen patients within the represented multi-source data domain; it should not be described as independent external validation.
 
 The following example selects samples belonging to one official subset:
 
